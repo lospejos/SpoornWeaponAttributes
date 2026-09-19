@@ -1,6 +1,6 @@
 plugins {
     id "architectury-plugin" version "3.5.169"
-    id "dev.architectury.loom-no-remap" version "1.17.483" apply false
+    id "dev.architectury.loom-no-remap" version "1.17.493" apply false
 }
 
 architectury {

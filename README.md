@@ -3,7 +3,7 @@ Weapon Attributes minecraft mod
 
 ## Supported Versions
 
-- Minecraft 26.2
+- Minecraft 26.3
 - Fabric and NeoForge
 - Java 25+
 

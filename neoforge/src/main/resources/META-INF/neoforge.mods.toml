@@ -19,20 +19,20 @@ config = "spoornweaponattributes-common.mixins.json"
 [[dependencies.spoornweaponattributes]]
 modId = "neoforge"
 mandatory = true
-versionRange = "[26.2,)"
+versionRange = "[26.3,)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.spoornweaponattributes]]
 modId = "minecraft"
 mandatory = true
-versionRange = "[26.2,26.3)"
+versionRange = "[26.3,26.4)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.spoornweaponattributes]]
 modId = "cloth_config"
 mandatory = true
-versionRange = "[26.2,)"
+versionRange = "[26.3,)"
 ordering = "NONE"
 side = "CLIENT"
