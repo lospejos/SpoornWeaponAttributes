@@ -95,3 +95,15 @@ publishing {
         // Add repositories to publish to here.
     }
 }
+
+// Client game test: real client + integrated server, run with `gradlew :fabric:runClientGameTest`.
+fabricApi {
+    configureTests {
+        createSourceSet = true
+        modId = 'spoornweaponattributes-test'
+        enableGameTests = false
+        enableClientGameTests = true
+        eula = true
+        clearRunDirectory = true
+    }
+}
